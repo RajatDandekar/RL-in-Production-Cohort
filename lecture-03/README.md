@@ -1,6 +1,6 @@
 # Lecture 3 · GRPO and its variants
 
-Slides: [web](https://rl-production-lecture-3.vercel.app) · [PDF](Lecture-3-slides.pdf)
+Slides: [web](https://rl-production-lecture-3.vercel.app) · [PDF](Lecture-3-slides.pdf) · [Board notes](Lecture-3-Board-Notes.pdf)
 
 This lecture has two assignments. Both run on a free Colab T4 GPU.
 
