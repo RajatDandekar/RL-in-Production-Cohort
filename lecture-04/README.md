@@ -1,6 +1,6 @@
 # Lecture 4 · From preferences to agents: DPO and agentic RL
 
-Slides: [web](https://rl-production-lecture-4.vercel.app) · [PDF](Lecture-4-slides.pdf)
+Slides: [web](https://rl-production-lecture-4.vercel.app) · [PDF](Lecture-4-slides.pdf) · [Board notes](Lecture-4-Board-Notes.pdf)
 
 The web version has the films of the real runs. The PDF shows the last picture of each film.
 
